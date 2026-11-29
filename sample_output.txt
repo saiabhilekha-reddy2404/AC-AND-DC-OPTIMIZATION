@@ -30,3 +30,38 @@ Total AC Source Power: 940.80 W
 Total DC Source Power: 914.30 W
 Total Difference: 26.50 W
 ---------------------------------------------------------------------------
+
+updated sample output
+
+AC AND DC OPTIMIZATION RESULTS
+---------------------------------------------------------------------------
+
+Load: LED Lighting
+Selected System: DC
+AC Source Power: 105.39 W
+DC Source Power: 102.49 W
+AC Loss: 5.39 W
+DC Loss: 2.49 W
+Power Savings: 2.90 W
+
+Load: Computer System
+Selected System: DC
+AC Source Power: 272.36 W
+DC Source Power: 262.06 W
+AC Loss: 22.36 W
+DC Loss: 12.06 W
+Power Savings: 10.30 W
+
+Load: Industrial Load
+Selected System: AC
+AC Source Power: 522.96 W
+DC Source Power: 556.48 W
+AC Loss: 22.96 W
+DC Loss: 56.48 W
+Power Savings: 33.51 W
+
+---------------------------------------------------------------------------
+Total AC Source Power: 900.71 W
+Total DC Source Power: 921.02 W
+Total Difference: 20.31 W
+---------------------------------------------------------------------------
